@@ -26,7 +26,7 @@
       { o: "gurka", e: "🥒" }, { o: "tårta", e: "🎂" }, { o: "glass", e: "🍦" },
       { o: "lampa", e: "💡" }, { o: "penna", e: "✏️" }, { o: "väska", e: "🎒" },
       { o: "byxor", e: "👖" }, { o: "tröja", e: "👕" }, { o: "jacka", e: "🧥" },
-      { o: "mössa", e: "🧢" }, { o: "vante", e: "🧤" }, { o: "cykel", e: "🚲" },
+      { o: "mössa", e: "🧢", b: "bild/mossa.svg" }, { o: "vante", e: "🧤", b: "bild/vante.svg" }, { o: "cykel", e: "🚲" },
       { o: "mamma", e: "👩" }, { o: "pappa", e: "👨" }, { o: "skola", e: "🏫" },
       { o: "kudde", e: "🛌", b: "bild/kudde.svg" }, { o: "täcke", e: "🛏️", b: "bild/tacke.svg" }, { o: "kvast", e: "🧹" }
     ],
